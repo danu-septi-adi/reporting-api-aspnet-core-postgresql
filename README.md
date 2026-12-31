@@ -1,5 +1,7 @@
 # Compastian Group — Reporting & Compliance API (ASP.NET Core 10 + PostgreSQL)
 
+**[English](./README.md) · [Bahasa Indonesia](./README.id.md)**
+
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
 ![EF Core](https://img.shields.io/badge/EF%20Core-LINQ%20Queries-512BD4)
