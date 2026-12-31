@@ -1,0 +1,9 @@
+# .NET
+bin/
+obj/
+*/bin/
+*/obj/
+.vs/
+*.user
+.env
+

@@ -1,0 +1,14 @@
+services:
+  dotnet-reporting:
+    build: ./reporting
+    container_name: compastian-dotnet-reporting
+    ports: ["8701:8701"]
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__ReportingDb: "Host=postgres;Port=5432;Database=reporting_db;Username=compastian;Password=compastian_dev_pg"
+    networks: [compastian_mesh]
+    restart: unless-stopped
+
+networks:
+  compastian_mesh:
+    external: true
