@@ -67,19 +67,42 @@ sequenceDiagram
 | `POST` | `/api/v1/reports` | Create report + append chronological `AuditLogRecord` |
 | `GET` | `/api/v1/audit-logs` | Latest 100 audit trail entries |
 
-## Quick Start (Docker)
+## Setup Tutorial
+
+### Option A — With Docker (Recommended)
+
+**Prerequisites:** Docker Desktop / Docker Engine + Compose v2.
 
 ```bash
-docker network create compastian_mesh 2>/dev/null || true
+# 1. Clone repo
+git clone https://github.com/danu-septi-adi/reporting-api-aspnet-core-postgresql.git
+cd reporting-api-aspnet-core-postgresql
+
+# 2. Create shared ecosystem network (once)
+docker network create compastian_mesh
+
+# 3. Build and start ASP.NET Core 10 Reporting API (port 8701)
 docker compose up -d --build
 ```
 
-## Quick Start (Local .NET 10)
+### Option B — Without Docker (Local .NET 10 SDK or Release Build)
+
+**Prerequisites:** .NET `10.0` SDK / Runtime (PostgreSQL optional — automatically uses `memory-fallback` when offline).
 
 ```powershell
+# Run directly from source
 cd reporting
+dotnet restore
 dotnet run --urls http://localhost:8701
+
+# Or run the pre-built release artifact (from GitHub Releases v0.1.0)
+dotnet Compastian.Reporting.dll
 ```
+
+### Quick Test
+- `http://localhost:8701/health/ready`
+- `http://localhost:8701/api/v1/reports/summary`
+- `http://localhost:8701/api/v1/reports/export/csv`
 
 ## License
 
