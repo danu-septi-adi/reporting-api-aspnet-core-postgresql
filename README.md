@@ -10,6 +10,16 @@ Enterprise **Reporting, Settlement & Compliance Audit API** for the **Compastian
 
 ---
 
+## Screenshots (Built-in Reporting Console • `http://localhost:8701/`)
+
+| Desktop (`1440×900`) | Laptop (`1024×768`) |
+| :---: | :---: |
+| ![Desktop](./docs/screenshots/desktop.jpg) | ![Laptop](./docs/screenshots/laptop.jpg) |
+| **Tablet (`768×1024`)** | **Mobile (`390×844` • `☰` Burger • `0px` Overflow)** |
+| ![Tablet](./docs/screenshots/tablet.jpg) | ![Mobile](./docs/screenshots/mobile.jpg) |
+
+---
+
 ## Business Process Flow
 
 ```mermaid
